@@ -35,15 +35,15 @@ I take a problem from the thought to the realization. Before I build, I research
 
 Dashboards, internal tools, integrations and apps. The full list with case studies is on [giannims.com/work](https://www.giannims.com/work).
 
-| Year | Project | What |
-|---|---|---|
-| 2026 | [Skai Customs](https://www.giannims.com/work/skai-customs) | Web, internal tool |
-| 2026 | [Marlog Automotive](https://www.giannims.com/work/marlog-automotive) | Web, dashboard |
-| 2026 | [SoundCheckd](https://www.giannims.com/work/soundcheckd) | iOS and web, dashboard |
-| 2026 | [Storax B.V.](https://www.giannims.com/work/storax-bv) | Web, integration |
-| 2026 | [TabCraft](https://www.giannims.com/work/tabcraft) | Browser extension |
-| 2026 | [FiDocs B.V.](https://www.giannims.com/work/fidocs-bv) | Web, internal tool |
-| 2025 | [De Tilburgse Voedselbank](https://www.giannims.com/work/tilburgse-voedselbank) | Web, migration |
-| 2025 | [CSI Fresh](https://www.giannims.com/work/csi-fresh) | Web, dashboard |
-| 2025 | [NursiTree](https://www.giannims.com/work/nursitree) | Web, internal tool |
-| 2025 | [Van der Haas Transport](https://www.giannims.com/work/van-der-haas) | Web, dashboard |
+| Project | What |
+|---|---|
+| [Skai Customs](https://www.giannims.com/work/skai-customs) | Web, internal tool |
+| [Marlog Automotive](https://www.giannims.com/work/marlog-automotive) | Web, dashboard |
+| [SoundCheckd](https://www.giannims.com/work/soundcheckd) | iOS and web, dashboard |
+| [Storax B.V.](https://www.giannims.com/work/storax-bv) | Web, integration |
+| [TabCraft](https://www.giannims.com/work/tabcraft) | Browser extension |
+| [FiDocs B.V.](https://www.giannims.com/work/fidocs-bv) | Web, internal tool |
+| [De Tilburgse Voedselbank](https://www.giannims.com/work/tilburgse-voedselbank) | Web, migration |
+| [CSI Fresh](https://www.giannims.com/work/csi-fresh) | Web, dashboard |
+| [NursiTree](https://www.giannims.com/work/nursitree) | Web, internal tool |
+| [Van der Haas Transport](https://www.giannims.com/work/van-der-haas) | Web, dashboard |
