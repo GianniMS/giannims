@@ -7,7 +7,6 @@ I take a problem from the thought to the realization. Before I build, I research
 [![Portfolio](https://img.shields.io/badge/giannims.com-000000?style=for-the-badge)](https://www.giannims.com)
 [![CV](https://img.shields.io/badge/CV-000000?style=for-the-badge)](https://www.giannims.com/cv)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gianni-mendon%C3%A7a-semedo-447667234/)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCA3DGaSm6epEeLjND-SWd1A)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:giannims2002@gmail.com)
 
 ## Open source
