@@ -1,4 +1,4 @@
-# Hi, I'm Gianni
+<h1><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-dark.svg"><img src="assets/title-light.svg" alt="Hi, I'm Gianni" height="47"></picture></h1>
 
 **Full stack developer in Rotterdam.** Software, design, research, strategy and marketing.
 
@@ -9,7 +9,7 @@ I take a problem from the thought to the realization. Before I build, I research
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gianni-mendon%C3%A7a-semedo-447667234/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:giannims2002@gmail.com)
 
-## Tech
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-dark.svg"><img src="assets/tech-light.svg" alt="Tech" height="32"></picture></h2>
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-333333?style=flat&logo=typescript)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
@@ -25,13 +25,13 @@ I take a problem from the thought to the realization. Before I build, I research
 ![Azure DevOps](https://img.shields.io/badge/-Azure%20DevOps-333333?style=flat&logo=azure-devops)
 ![Figma](https://img.shields.io/badge/-Figma-333333?style=flat&logo=figma)
 
-## Open source
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/open-source-dark.svg"><img src="assets/open-source-light.svg" alt="Open source" height="32"></picture></h2>
 
 - **[LEO](https://github.com/GianniMS/local-environment-observer)**: Local Environment Observer. A Mac app that watches your network and the Bluetooth devices around you, with a firewall, honeypots and an encrypted vault.
 - **[Summit](https://github.com/GianniMS/summit)**: a Mac app that shows the full picture of your money, built for the Netherlands.
 - **[What's Left](https://github.com/GianniMS/whats-left)**: figure out what's left to do for your school assignments.
 
-## Client work
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/client-work-dark.svg"><img src="assets/client-work-light.svg" alt="Client work" height="32"></picture></h2>
 
 Dashboards, internal tools, integrations and apps. The full list with case studies is on [giannims.com/work](https://www.giannims.com/work).
 
