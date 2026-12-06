@@ -47,3 +47,5 @@ Dashboards, internal tools, integrations and apps. The full list with case studi
 | [CSI Fresh](https://www.giannims.com/work/csi-fresh) | Web, dashboard |
 | [NursiTree](https://www.giannims.com/work/nursitree) | Web, internal tool |
 | [Van der Haas Transport](https://www.giannims.com/work/van-der-haas) | Web, dashboard |
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gms-dark.svg"><img src="assets/gms-light.svg" alt="GMS" height="35"></picture></p>
